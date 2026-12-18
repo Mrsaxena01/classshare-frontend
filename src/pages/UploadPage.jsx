@@ -192,7 +192,7 @@ function UploadPage() {
                                 <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--hairline)] bg-[var(--canvas-elevated)]">
                                     {item.icon}
                                 </div>
-                                <h3 className="text-base font-semibold text-[var(--ink)]">
+                                <h3 className="text-yellow-500 font-semibold text-[var(--ink)]">
                                     {item.title}
                                 </h3>
                                 <Paragraph className="!mt-2 !text-sm !leading-relaxed !text-[var(--body)] !mb-0">
